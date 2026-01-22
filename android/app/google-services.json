@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1080133433508",
+    "project_id": "livescoreapp-9ff67",
+    "storage_bucket": "livescoreapp-9ff67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080133433508:android:261d2ea24ddf1b04344e31",
+        "android_client_info": {
+          "package_name": "com.example.livescoreapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1080133433508-ra14us7qgak61fp4cph3l0gvutt49ujb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.livescoreapp",
+            "certificate_hash": "425d3adeeed46e9f9997cdad939240bc38f3cb8b"
+          }
+        },
+        {
+          "client_id": "1080133433508-4jlg13vbmlf4kdjt33ci0ni34rlq24np.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfyU6yhGF945xQbLTY6HzUVmr2PHL_uv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1080133433508-4jlg13vbmlf4kdjt33ci0ni34rlq24np.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1080133433508-rr8h49nmge3nepfv5g4gkk8504a6jcv0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.livescoreapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
